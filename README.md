@@ -131,7 +131,7 @@ https://dashy-vista.vercel.app/
 <table>
   <tr>
     <td align="center">
-      <a href="https://www.youtube.com/watch?v=ep3N_wRwrlI" target="_blank">
+      <a href="https://youtu.be/Oj_ES0E5oBE" target="_blank">
         <img src="https://img.youtube.com/vi/ep3N_wRwrlI/0.jpg" alt="SentinelMind Demo" width="300"/>
       </a>
       <br/>
